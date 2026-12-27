@@ -9,7 +9,29 @@
 <meta property="og:description" content="제비도 아닌 놈이 허구한 날 박씨 대신 썰을 물고 온다.">
 <meta property="og:image" content="https://mijonjaelog.github.io/yojigyeong-homepage/img/seed.webp">
 <meta name="theme-color" content="#141b19">
-<style>html,body{margin:0;background:#e9efec}</style>
+<style>html,body{margin:0;background:#e9efec}.wt .kinds{--ph:206px;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:14px;padding-top:calc(var(--ph) + 10px)}
+.wt .hint{position:absolute;inset:0 0 auto;height:var(--ph);display:grid;place-items:center;border:2.5px dashed #9db3a9;border-radius:10px;color:var(--sub)}
+.wt .kinds summary{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;height:78px;border:var(--e);border-radius:10px;background:var(--tint);font-size:clamp(14px,3.9vw,16px);letter-spacing:-.05em;white-space:nowrap}
+.wt .kinds summary .seed{width:20px;height:30px;transition:background-color 0s 9999999s}
+.wt .kinds summary .seed::after{left:5px;top:7px;width:5px;height:13px}
+.wt .kinds summary::after{content:"✓";position:absolute;right:5px;top:5px;width:19px;height:19px;border-radius:50%;background:var(--ink);color:#fff;font:800 12px/19px Pretendard,sans-serif;letter-spacing:0;text-align:center;opacity:0;transition:opacity 0s 9999999s}
+.wt .kinds details[open]>summary{background:var(--main);color:#fff;box-shadow:0 0 0 3px var(--pt)}
+.wt .kinds details[open]>summary .seed{background-color:var(--pt);transition-delay:0s}
+.wt .kinds details[open]>summary::after{opacity:1;transition-delay:0s}
+.wt .crack{position:absolute;z-index:1;inset:0 0 auto;height:var(--ph);display:grid;grid-template-columns:36% 1fr;border:var(--e);border-radius:10px;background:#fff;overflow:hidden}
+.wt .crack .im{position:relative;border-right:var(--e)}
+.wt .crack .im img{position:absolute;inset:0}
+.wt .crack .tx{padding:12px 13px;display:flex;flex-direction:column;justify-content:center;gap:9px}
+.wt .crack .nm{display:block;font-size:21px;color:var(--main)}
+.wt .crack .q{position:relative;border:var(--e);border-radius:18px;padding:9px 13px;font-weight:700;line-height:1.45;margin-left:-32px;background:#fff}
+.wt .crack .d{font-size:14px;line-height:1.45;color:var(--sub)}
+.wt .key{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px;font-size:14px;font-weight:600}
+.wt .key span{display:flex;align-items:center;gap:6px}
+.wt .key i{width:19px;height:19px;border-radius:5px;border:2px solid var(--ink);background:var(--main);box-shadow:0 0 0 2px var(--pt);margin:0 3px 0 2px}
+.wt .key i+b,.wt .key b{display:inline-block;width:19px;height:19px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;line-height:19px;text-align:center}
+.wt .free{grid-column:span 3;display:flex;flex-direction:column;justify-content:center;padding:6px 12px;border:var(--e);border-radius:10px;background:var(--peach);font-size:14px;line-height:1.4}
+@media(min-width:600px){.wt .kinds{--ph:220px;grid-template-columns:repeat(5,1fr);gap:9px}.wt .kinds summary{height:88px;font-size:17px}.wt .free{grid-column:span 2}.wt .crack{grid-template-columns:220px 1fr}.wt .crack .tx{padding:18px 22px}.wt .crack .q{font-size:18px;margin-left:-44px}}
+</style>
 </head>
 <body>
 <style>
@@ -58,27 +80,8 @@ html,body{margin:0}
 .wt .mix{display:flex;margin-top:22px;border:var(--e);border-radius:8px;overflow:hidden;font-weight:700;font-size:14px;line-height:1.35}
 .wt .mix span{padding:9px 6px;text-align:center}
 .wt .mix b{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:24px;line-height:1.1}
-.wt .kinds{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-flow:row dense;gap:8px;margin-top:20px}
-.wt .kinds>details,.wt .free{border:var(--e);border-radius:10px;background:var(--tint);overflow:hidden}
-.wt .kinds summary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:88px;font-size:16px}
-.wt .kinds summary:hover{background:#dbe8e2}
 .wt .seed{position:relative;width:23px;height:35px;background:#fff;border:2.4px solid var(--ink);border-radius:50%/74% 74% 26% 26%}
 .wt .seed::after{content:"";position:absolute;left:6px;top:9px;width:6px;height:15px;border-left:2px solid var(--ink);border-radius:50%}
-.wt .kinds>details[open]{grid-column:1/-1;background:#fff}
-.wt .kinds>details[open]>summary{flex-direction:row;justify-content:flex-start;height:auto;padding:10px 14px;background:var(--main);color:#fff;font-size:20px;border-bottom:var(--e)}
-.wt .kinds>details[open]>summary::after{content:"닫기";margin-left:auto;font:600 14px Pretendard,sans-serif;letter-spacing:0}
-.wt .kinds>details[open] .seed{width:18px;height:25px;transform:rotate(38deg);background:var(--pt)}
-.wt .kinds>details[open] .seed::after{left:4px;top:4px;height:12px;width:5px}
-.wt .crack{display:grid;grid-template-columns:36% 1fr;min-height:150px}
-.wt .crack .im{position:relative;border-right:var(--e);min-height:150px}
-.wt .crack .im img{position:absolute;inset:0}
-.wt .crack .tx{padding:16px 14px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.wt .crack .q{position:relative;border:var(--e);border-radius:18px;padding:10px 14px;font-weight:700;line-height:1.45;margin-left:-32px;background:#fff}
-.wt .crack .d{font-size:14px;color:var(--sub)}
-.wt .free{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;padding:10px 14px;background:var(--peach);font-size:14px;line-height:1.45;min-height:88px}
-.wt .free b{font-size:15px}
-.wt .kinds:has(>details[open]) .free{grid-column:span 3}
-.wt .kinds:has(>details[open]) .a19+.free{grid-column:span 2}
 .wt .fx{margin-top:20px;border:var(--e);border-radius:10px;overflow:hidden}
 .wt .fx>details+details{border-top:var(--e)}
 .wt .fx>details>summary{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2px 14px;padding:13px 16px}
@@ -138,7 +141,7 @@ html,body{margin:0}
 .wt .end{position:relative;margin-top:60px;border-top:var(--e);height:clamp(300px,80vw,520px);overflow:hidden}
 .wt .end img{object-position:50% 14%}
 .wt .foot{padding:16px 18px 26px;background:var(--ink);color:#c3cfca;font-size:13px}
-@media(min-width:600px){.wt .cover .in{padding:0 40px 44px}.wt .sec{padding:76px 34px 0}.wt .kinds{grid-template-columns:repeat(5,1fr)}.wt .try.two{grid-template-columns:360px 1fr;align-items:center}.wt .crack{grid-template-columns:210px 1fr;min-height:190px}}
+@media(min-width:600px){.wt .cover .in{padding:0 40px 44px}.wt .sec{padding:76px 34px 0}.wt .try.two{grid-template-columns:360px 1fr;align-items:center}}
 </style>
 <div class="wt">
 <div class="cover"><div class="im"><img src="img/seed.webp" alt="박씨를 들고 웃는 진하겸"></div><div class="in"><h1>오늘도 세상은<br>요지경</h1><p>제비도 아닌 놈이 허구한 날 박씨 대신 썰을 물고 온다. 그런데 까보는 족족 아주 난리도 아니다.</p></div></div>
@@ -163,20 +166,21 @@ html,body{margin:0}
 <div class="sec"><div class="who"><div class="im"><img src="img/main.webp" alt="정면을 보고 웃는 진하겸"></div><div><h2>진하겸</h2><p class="lead">28세, 183cm<br>프리랜서 콘텐츠 작가</p><p>당신의 스스럼없는 남사친. 남의 연애는 기가 막히게 분석하면서 자기 연애에는 허술합니다.</p></div></div>
 <div class="mix"><span style="flex:50;background:#d5e4dc"><b>50</b>능글맞은 친구</span><span style="flex:30;background:var(--pt);border-left:var(--e)"><b>30</b>도파민</span><span style="flex:20;background:var(--ink);color:#fff"><b>20</b>팩폭</span></div></div>
 <div class="sec"><h2>오늘은 어떤 썰로 할까</h2><p class="lead">박씨를 눌러 까 보세요. 하겸이가 이렇게 운을 뗍니다.</p>
-<div class="kinds">
-<details name="yjk" open><summary class="t"><span class="seed"></span>황당썰</summary><div class="crack"><div class="im"><img src="img/stunned.webp" alt="" style="object-position:50% 30%"></div><div class="tx"><p class="q">퇴사 사유 칸에 냉장고라고 적은 사람이 있어.</p><p class="d">기상천외한 행동과 질문</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>연애썰</summary><div class="crack"><div class="im"><img src="img/story.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><p class="q">헤어진 지 3년 됐는데 청첩장이 왔대.</p><p class="d">썸, 재회, 이별, 권태기</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>순애썰</summary><div class="crack"><div class="im"><img src="img/tender.webp" alt="" style="object-position:50% 30%"></div><div class="tx"><p class="q">7년을 좋아했는데, 본인만 안 들킨 줄 알더라.</p><p class="d">짝사랑, 설렘, 애틋함</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>도파민썰</summary><div class="crack"><div class="im"><img src="img/dopamine.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><p class="q">둘이 간 여행 사진에 신발이 세 켤레야.</p><p class="d">삼각관계, 배신, 폭로</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>금쪽이썰</summary><div class="crack"><div class="im"><img src="img/blunt.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><p class="q">축의금은 혼자 냈는데 밥은 넷이 먹고 갔대.</p><p class="d">특이한 사고방식과 행동</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>사이다썰</summary><div class="crack"><div class="im"><img src="img/main.webp" alt="" style="object-position:50% 30%"></div><div class="tx"><p class="q">월급 떼먹은 사장이 새 직장 면접에 왔대. 지원자로.</p><p class="d">반격, 역전, 통쾌한 결말</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>고구마썰</summary><div class="crack"><div class="im"><img src="img/listening.webp" alt="" style="object-position:50% 26%"></div><div class="tx"><p class="q">빌려준 돈 얘기를 3년째 못 꺼냈대. 매일 보는데.</p><p class="d">답답한 관계와 선택</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>일상썰</summary><div class="crack"><div class="im"><img src="img/sofa.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><p class="q">우리 팀 탕비실 간식, 드디어 범인 잡혔다.</p><p class="d">직장, 가족, 친구</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>소름썰</summary><div class="crack"><div class="im"><img src="img/midnight.webp" alt="" style="object-position:50% 16%"></div><div class="tx"><p class="q">이사 온 첫날, 옆집에서 내 이름을 불렀대.</p><p class="d">미스터리, 기묘한 우연</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>감동썰</summary><div class="crack"><div class="im"><img src="img/home.webp" alt="" style="object-position:50% 14%"></div><div class="tx"><p class="q">가게 문 닫는 마지막 날, 단골들이 줄을 섰어.</p><p class="d">선의, 인간애, 인연</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>논쟁썰</summary><div class="crack"><div class="im"><img src="img/blunt.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><p class="q">애인이 전 애인 장례식에 간대. 너는 보내 줘?</p><p class="d">가치관 차이, 딜레마</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>AI썰</summary><div class="crack"><div class="im"><img src="img/night-call.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><p class="q">이별 문자를 AI한테 써 달랬더니, AI가 말렸대.</p><p class="d">AI 대화, 창작 질문</p></div></div></details>
-<details name="yjk"><summary class="t"><span class="seed"></span>망상썰</summary><div class="crack"><div class="im"><img src="img/seed.webp" alt="" style="object-position:50% 16%"></div><div class="tx"><p class="q">하루만 투명해지면 어디부터 갈래? 난 정했어.</p><p class="d">비현실적인 가정과 상상</p></div></div></details>
+<div class="key"><span><i></i>지금 보는 썰</span><span><b>✓</b>읽은 썰</span></div>
+<div class="kinds"><p class="hint">박씨를 하나 골라 보세요</p>
+<details name="yjk" open><summary class="t"><span class="seed"></span>황당썰</summary><div class="crack"><div class="im"><img src="img/stunned.webp" alt="" style="object-position:50% 30%"></div><div class="tx"><b class="t nm">황당썰</b><p class="q">퇴사 사유 칸에 냉장고라고 적은 사람이 있어.</p><p class="d">기상천외한 행동과 질문</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>연애썰</summary><div class="crack"><div class="im"><img src="img/story.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><b class="t nm">연애썰</b><p class="q">헤어진 지 3년 됐는데 청첩장이 왔대.</p><p class="d">썸, 재회, 이별, 권태기</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>순애썰</summary><div class="crack"><div class="im"><img src="img/tender.webp" alt="" style="object-position:50% 30%"></div><div class="tx"><b class="t nm">순애썰</b><p class="q">7년을 좋아했는데, 본인만 안 들킨 줄 알더라.</p><p class="d">짝사랑, 설렘, 애틋함</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>도파민썰</summary><div class="crack"><div class="im"><img src="img/dopamine.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><b class="t nm">도파민썰</b><p class="q">둘이 간 여행 사진에 신발이 세 켤레야.</p><p class="d">삼각관계, 배신, 폭로</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>금쪽이썰</summary><div class="crack"><div class="im"><img src="img/blunt.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><b class="t nm">금쪽이썰</b><p class="q">축의금은 혼자 냈는데 밥은 넷이 먹고 갔대.</p><p class="d">특이한 사고방식과 행동</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>사이다썰</summary><div class="crack"><div class="im"><img src="img/main.webp" alt="" style="object-position:50% 30%"></div><div class="tx"><b class="t nm">사이다썰</b><p class="q">월급 떼먹은 사장이 새 직장 면접에 왔대. 지원자로.</p><p class="d">반격, 역전, 통쾌한 결말</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>고구마썰</summary><div class="crack"><div class="im"><img src="img/listening.webp" alt="" style="object-position:50% 26%"></div><div class="tx"><b class="t nm">고구마썰</b><p class="q">빌려준 돈 얘기를 3년째 못 꺼냈대. 매일 보는데.</p><p class="d">답답한 관계와 선택</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>일상썰</summary><div class="crack"><div class="im"><img src="img/sofa.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><b class="t nm">일상썰</b><p class="q">우리 팀 탕비실 간식, 드디어 범인 잡혔다.</p><p class="d">직장, 가족, 친구</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>소름썰</summary><div class="crack"><div class="im"><img src="img/midnight.webp" alt="" style="object-position:50% 16%"></div><div class="tx"><b class="t nm">소름썰</b><p class="q">이사 온 첫날, 옆집에서 내 이름을 불렀대.</p><p class="d">미스터리, 기묘한 우연</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>감동썰</summary><div class="crack"><div class="im"><img src="img/home.webp" alt="" style="object-position:50% 14%"></div><div class="tx"><b class="t nm">감동썰</b><p class="q">가게 문 닫는 마지막 날, 단골들이 줄을 섰어.</p><p class="d">선의, 인간애, 인연</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>논쟁썰</summary><div class="crack"><div class="im"><img src="img/blunt.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><b class="t nm">논쟁썰</b><p class="q">애인이 전 애인 장례식에 간대. 너는 보내 줘?</p><p class="d">가치관 차이, 딜레마</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>AI썰</summary><div class="crack"><div class="im"><img src="img/night-call.webp" alt="" style="object-position:50% 18%"></div><div class="tx"><b class="t nm">AI썰</b><p class="q">이별 문자를 AI한테 써 달랬더니, AI가 말렸대.</p><p class="d">AI 대화, 창작 질문</p></div></div></details>
+<details name="yjk"><summary class="t"><span class="seed"></span>망상썰</summary><div class="crack"><div class="im"><img src="img/seed.webp" alt="" style="object-position:50% 16%"></div><div class="tx"><b class="t nm">망상썰</b><p class="q">하루만 투명해지면 어디부터 갈래? 난 정했어.</p><p class="d">비현실적인 가정과 상상</p></div></div></details>
 <div class="free"><b>말로 해도 돼요</b>듣고 싶은 얘기를 채팅에 쓰세요.</div>
 </div></div>
 <div class="sec"><h2>듣기만 하면 심심하니까</h2><p class="lead">메시지 아래에 이런 카드가 붙습니다. 눌러 보세요.</p>
